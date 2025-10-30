@@ -1,0 +1,7 @@
+package st.tutor.student_tutor.auth.dto;
+
+import jakarta.validation.constraints.NotBlank;
+
+public record RefreshRequest(
+        @NotBlank String refreshToken
+) {}
